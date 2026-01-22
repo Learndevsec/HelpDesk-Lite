@@ -1,0 +1,5 @@
+package com.learndevsec.helpdesklite.entity;
+
+public enum Status {
+    OPEN, IN_PROGRESS, RESOLVED, CLOSED
+}

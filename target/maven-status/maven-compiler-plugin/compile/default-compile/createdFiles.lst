@@ -1,0 +1,10 @@
+com/learndevsec/helpdesklite/entity/Ticket.class
+com/learndevsec/helpdesklite/entity/Status.class
+com/learndevsec/helpdesklite/entity/User.class
+com/learndevsec/helpdesklite/controller/DashboardController.class
+com/learndevsec/helpdesklite/HelpDeskLiteApplication.class
+com/learndevsec/helpdesklite/controller/TicketController.class
+com/learndevsec/helpdesklite/repository/TicketRepository.class
+com/learndevsec/helpdesklite/controller/HealthCheckController.class
+com/learndevsec/helpdesklite/entity/Priority.class
+com/learndevsec/helpdesklite/entity/Role.class

@@ -1,0 +1,10 @@
+/workspaces/HelpDesk-Lite/src/main/java/com/learndevsec/helpdesklite/controller/DashboardController.java
+/workspaces/HelpDesk-Lite/src/main/java/com/learndevsec/helpdesklite/HelpDeskLiteApplication.java
+/workspaces/HelpDesk-Lite/src/main/java/com/learndevsec/helpdesklite/entity/Priority.java
+/workspaces/HelpDesk-Lite/src/main/java/com/learndevsec/helpdesklite/entity/User.java
+/workspaces/HelpDesk-Lite/src/main/java/com/learndevsec/helpdesklite/entity/Status.java
+/workspaces/HelpDesk-Lite/src/main/java/com/learndevsec/helpdesklite/entity/Role.java
+/workspaces/HelpDesk-Lite/src/main/java/com/learndevsec/helpdesklite/controller/HealthCheckController.java
+/workspaces/HelpDesk-Lite/src/main/java/com/learndevsec/helpdesklite/controller/TicketController.java
+/workspaces/HelpDesk-Lite/src/main/java/com/learndevsec/helpdesklite/entity/Ticket.java
+/workspaces/HelpDesk-Lite/src/main/java/com/learndevsec/helpdesklite/repository/TicketRepository.java
